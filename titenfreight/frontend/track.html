@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+
+
+<!-- Mirrored from titenfreight.com/track by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 03 Nov 2025 11:22:52 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="R4yYIHtAcbaitQ7esZSsWuvCfANlysmRYujXFmVK">
+    <meta name="description" content="Titenfreight - Professional logistics and shipping company providing worldwide freight solutions">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon" sizes="144x144">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon" sizes="114x114">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon" sizes="72x72">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="shortcut icon">
+
+    <title>Titenfreight - Professional Logistics &amp; Shipping Solutions</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net/">
+    <link href="https://fonts.bunny.net/css?family=playfair-display:400,500,600,700|montserrat:300,400,500,600,700&amp;display=swap" rel="stylesheet" />
+    
+
+
+    <!-- sweetalert -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.min.css"
+        integrity="sha256-VqBagSPahwzjkw8/E0KAY23AmFZuYBxX6f6uVDgY1rg=" crossorigin="anonymous">
+        
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        horizon: {
+  50:  '#eef5fb',
+  100: '#d9e7f5',
+  200: '#b7d2ea',
+  300: '#86b4da',
+  400: '#4f8ec6',
+  500: '#00376c', // base color
+  600: '#002f5c',
+  700: '#00264a',
+  800: '#001e39',
+  900: '#00182e',
+  950: '#000e1b'
+},
+                        gold: {
+                            400: '#fcd34d',
+                            500: '#fcb529',
+                            600: '#f59e0b',
+                        },
+                        secondary: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617',
+                        },
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.3s ease-out',
+                        'scale': 'scale 0.3s ease-in-out',
+                        'bounce-slow': 'bounce 3s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scale: {
+                            '0%': { transform: 'scale(0.95)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                    boxShadow: {
+                        'soft': '0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04)',
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- jQuery -->
+     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <!-- <script src="http://unpkg.com/alpinejs" defer></script> -->
+
+    <style>
+        [x-cloak] { display: none !important; }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+    </style>
+    <script src="//code.jivosite.com/widget/UDXVVrEptg" async></script>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col bg-white text-secondary-900">
+    <!-- Top Bar -->
+    <div class="bg-horizon-800 text-white py-2 hidden md:block">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center text-sm">
+                <div class="flex items-center space-x-6">
+                    <a href="mailto:support@titenfreight.com" class="flex items-center hover:text-gold-400 transition-colors duration-200">
+                        <i class="fas fa-envelope mr-2"></i>
+                        support@titenfreight.com
+                    </a>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 transition-all duration-300 bg-horizon-700 shadow-lg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="/index.html" class="flex items-center">
+
+             
+
+                        <span class="font-display text-2xl md:text-3xl font-bold text-white tracking-wide">
+                            Titen<span class="text-gold-500">freight</span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="/index.html" class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        Home
+                    </a>
+                    <a href="logistics.html" class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        Logistics
+                    </a>
+                    <a href="services.html" class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        Services
+                    </a>
+                    <a href="about.html" class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        About
+                    </a>
+                    <a href="contact.html" class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        Contact
+                    </a>
+                </nav>
+
+                <!-- Get Quote Button (Desktop) -->
+                <div class="hidden md:block">
+                    <a href="track.html" class="inline-flex items-center px-6 py-2 border border-transparent text-base font-medium rounded-md text-horizon-700 bg-gold-500 hover:bg-gold-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500 transition-colors duration-200">
+                        TRACK
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white hover:text-gold-400 focus:outline-none">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-horizon-700 shadow-lg hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/index.html" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    Home
+                </a>
+                <a href="logistics.html" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    Logistics
+                </a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    Services
+                </a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    About
+                </a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    Contact
+                </a>
+                <div class="pt-4">
+                    <a href="track.html" class="block w-full text-center px-3 py-2 rounded-md text-base font-medium text-horizon-700 bg-gold-500 hover:bg-gold-600 transition-colors duration-200">
+                        TRACK
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <!-- Page Content -->
+    <main class="flex-grow">
+        <div class="animate-fade-in">
+            <!-- Hero Section -->
+<section class="relative h-96 flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-horizon-900/90 to-horizon-700/70 z-10"></div>
+    <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=2070&amp;q=80"
+             alt="Track Your Shipment"
+             class="w-full h-full object-cover">
+    </div>
+
+    <div class="relative z-20 text-center text-white px-4 sm:px-6 lg:px-8">
+        <h1 class="font-display text-4xl md:text-6xl font-bold mb-4 animate-slide-up">
+            Track Your <span class="text-gold-400">Shipment</span>
+        </h1>
+        <p class="text-xl mb-4 animate-slide-up" style="animation-delay: 0.2s;">
+            Get real-time updates on your package location
+        </p>
+        <p class="text-lg animate-slide-up" style="animation-delay: 0.4s;">
+            Enter your tracking number to see current status and estimated delivery
+        </p>
+    </div>
+</section>
+
+<!-- Tracking Form Section -->
+<section class="py-16 lg:py-24">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <!-- Tracking Form -->
+            <div class="bg-gradient-to-r from-horizon-700 to-horizon-800 rounded-2xl p-8 md:p-12 mb-12 text-white shadow-2xl relative overflow-hidden">
+                <div class="absolute right-0 top-0 opacity-10">
+                    <i class="fas fa-truck text-9xl transform -rotate-12 translate-x-10 -translate-y-10"></i>
+                </div>
+
+                <div class="relative z-10">
+                    <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">
+                        Track Your Package
+                    </h2>
+                    <p class="text-lg text-gray-200 mb-8 max-w-2xl">
+                        Enter your tracking number below to get real-time updates on your shipment's location, status, and estimated delivery time.
+                    </p>
+                        
+
+                    <form id="trackParcelForm">
+                                              <div class="relative">
+                            <label for="tracking_number" class="block text-sm font-medium text-gray-200 mb-2">
+                                Tracking Number
+                            </label>
+                            <div class="relative">
+                                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                                    <i class="fas fa-search text-gray-400"></i>
+                                </div>
+                                <input type="text"
+                                       id="trackingNumber"
+                                       placeholder="Enter tracking number (e.g., RMF123456789)"
+                                       class="w-full pl-12 pr-4 py-4 bg-white text-gray-700 rounded-lg shadow-inner focus:ring-2 focus:ring-gold-400 focus:border-transparent outline-none transition-all duration-300 hover:shadow-lg"
+                                       >
+                                <div class="absolute inset-y-0 right-0 pr-4 flex items-center" x-show="isLoading">
+                                    <svg class="animate-spin h-5 w-5 text-gold-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full md:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-600 text-horizon-800 font-semibold rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500 flex items-center justify-center mt-6">
+                                Track Your Package
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Sample Tracking Result (if tracking data exists) -->
+                    </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="py-16 lg:py-24 bg-gradient-to-br from-horizon-50 to-gold-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-horizon-800 mb-4">
+                Tracking <span class="text-gold-600">Features</span>
+            </h2>
+            <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+                Advanced tracking capabilities to keep you informed every step of the way
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-white rounded-xl shadow-soft p-8 text-center hover:shadow-lg transition-shadow duration-300">
+                <div class="w-16 h-16 bg-horizon-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-map-marker-alt text-2xl text-horizon-600"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-horizon-800 mb-4">Live Tracking</h3>
+                <p class="text-secondary-600 leading-relaxed">
+                    Follow your package in real-time with our interactive map and detailed status updates throughout the delivery process.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-white rounded-xl shadow-soft p-8 text-center hover:shadow-lg transition-shadow duration-300">
+                <div class="w-16 h-16 bg-gold-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-bell text-2xl text-gold-600"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-horizon-800 mb-4">Delivery Alerts</h3>
+                <p class="text-secondary-600 leading-relaxed">
+                    Set up SMS or email notifications to stay updated with your package status and receive delivery confirmations.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-white rounded-xl shadow-soft p-8 text-center hover:shadow-lg transition-shadow duration-300">
+                <div class="w-16 h-16 bg-horizon-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-calendar-alt text-2xl text-horizon-600"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-horizon-800 mb-4">Delivery Options</h3>
+                <p class="text-secondary-600 leading-relaxed">
+                    Customize delivery preferences, reschedule deliveries, or redirect packages to meet your availability.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Support Section -->
+<section class="py-16 lg:py-24">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl shadow-soft p-8 md:p-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-horizon-800 mb-6">
+                        Need <span class="text-gold-600">Assistance?</span>
+                    </h2>
+                    <p class="text-lg text-secondary-600 mb-8 leading-relaxed">
+                        Our customer support team is available 24/7 to help with your delivery questions, concerns, and special requests. We're here to ensure your shipping experience is smooth and worry-free.
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-gold-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-clock text-gold-600 text-sm"></i>
+                            </div>
+                            <span class="text-secondary-700">24/7 Customer Support</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-gold-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-headset text-gold-600 text-sm"></i>
+                            </div>
+                            <span class="text-secondary-700">Expert Logistics Assistance</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-gold-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-shield-alt text-gold-600 text-sm"></i>
+                            </div>
+                            <span class="text-secondary-700">Secure Package Handling</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="mailto:support@titenfreight.com"
+                           class="inline-flex items-center justify-center px-6 py-3 bg-horizon-600 hover:bg-horizon-700 text-white font-semibold rounded-lg transition-colors duration-200">
+                            <i class="fas fa-envelope mr-2"></i>
+                            Email Support
+                        </a>
+                        <a href="contact.html"
+                           class="inline-flex items-center justify-center px-6 py-3 border-2 border-gold-500 text-gold-600 hover:bg-gold-500 hover:text-white font-semibold rounded-lg transition-colors duration-200">
+                            <i class="fas fa-phone mr-2"></i>
+                            Contact Us
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=500&amp;q=80"
+                             alt="Customer Support"
+                             class="w-80 h-80 object-cover rounded-2xl shadow-lg">
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-gold-500 rounded-full flex items-center justify-center shadow-lg">
+                            <i class="fas fa-headset text-2xl text-white"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-16 lg:py-24 bg-gradient-to-br from-gold-50 to-horizon-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-horizon-800 mb-4">
+                Frequently Asked <span class="text-gold-600">Questions</span>
+            </h2>
+            <p class="text-lg text-secondary-600 max-w-2xl mx-auto">
+                Quick answers to common tracking and delivery questions
+            </p>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-4" x-data="{selected:1}">
+            <!-- FAQ 1 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden bg-white shadow-sm">
+                <button
+                    @click="selected !== 1 ? selected = 1 : selected = null"
+                    class="flex justify-between items-center w-full px-6 py-4 text-left text-horizon-800 font-semibold hover:bg-gray-50 focus:outline-none transition-colors duration-200"
+                >
+                    <span>How do I track my package?</span>
+                    <svg
+                        :class="{'rotate-180': selected === 1}"
+                        class="h-5 w-5 text-gold-600 transform transition-transform duration-200"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                    >
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+                <div
+                    x-show="selected === 1"
+                    x-transition:enter="transition ease-out duration-200"
+                    x-transition:enter-start="opacity-0 transform -translate-y-4"
+                    x-transition:enter-end="opacity-100 transform translate-y-0"
+                    x-transition:leave="transition ease-in duration-150"
+                    x-transition:leave-start="opacity-100 transform translate-y-0"
+                    x-transition:leave-end="opacity-0 transform -translate-y-4"
+                    class="px-6 py-4 bg-gray-50 text-secondary-700"
+                >
+                    You can track your package by entering your tracking number in the search field above. Your tracking number is provided in your shipping confirmation email or receipt.
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden bg-white shadow-sm">
+                <button
+                    @click="selected !== 2 ? selected = 2 : selected = null"
+                    class="flex justify-between items-center w-full px-6 py-4 text-left text-horizon-800 font-semibold hover:bg-gray-50 focus:outline-none transition-colors duration-200"
+                >
+                    <span>What if my package is delayed?</span>
+                    <svg
+                        :class="{'rotate-180': selected === 2}"
+                        class="h-5 w-5 text-gold-600 transform transition-transform duration-200"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                    >
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+                <div
+                    x-show="selected === 2"
+                    x-transition:enter="transition ease-out duration-200"
+                    x-transition:enter-start="opacity-0 transform -translate-y-4"
+                    x-transition:enter-end="opacity-100 transform translate-y-0"
+                    x-transition:leave="transition ease-in duration-150"
+                    x-transition:leave-start="opacity-100 transform translate-y-0"
+                    x-transition:leave-end="opacity-0 transform -translate-y-4"
+                    class="px-6 py-4 bg-gray-50 text-secondary-700"
+                >
+                    If your package is experiencing delays, you'll see updated delivery estimates in your tracking information. For additional assistance, please contact our customer support team.
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden bg-white shadow-sm">
+                <button
+                    @click="selected !== 3 ? selected = 3 : selected = null"
+                    class="flex justify-between items-center w-full px-6 py-4 text-left text-horizon-800 font-semibold hover:bg-gray-50 focus:outline-none transition-colors duration-200"
+                >
+                    <span>Can I change my delivery address?</span>
+                    <svg
+                        :class="{'rotate-180': selected === 3}"
+                        class="h-5 w-5 text-gold-600 transform transition-transform duration-200"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                    >
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+                <div
+                    x-show="selected === 3"
+                    x-transition:enter="transition ease-out duration-200"
+                    x-transition:enter-start="opacity-0 transform -translate-y-4"
+                    x-transition:enter-end="opacity-100 transform translate-y-0"
+                    x-transition:leave="transition ease-in duration-150"
+                    x-transition:leave-start="opacity-100 transform translate-y-0"
+                    x-transition:leave-end="opacity-0 transform -translate-y-4"
+                    class="px-6 py-4 bg-gray-50 text-secondary-700"
+                >
+                    Yes, in most cases you can change your delivery address by contacting our customer support team with your tracking number and the new delivery details.
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="border border-gray-200 rounded-lg overflow-hidden bg-white shadow-sm">
+                <button
+                    @click="selected !== 4 ? selected = 4 : selected = null"
+                    class="flex justify-between items-center w-full px-6 py-4 text-left text-horizon-800 font-semibold hover:bg-gray-50 focus:outline-none transition-colors duration-200"
+                >
+                    <span>How accurate are the delivery estimates?</span>
+                    <svg
+                        :class="{'rotate-180': selected === 4}"
+                        class="h-5 w-5 text-gold-600 transform transition-transform duration-200"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 20 20"
+                        fill="currentColor"
+                    >
+                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </button>
+                <div
+                    x-show="selected === 4"
+                    x-transition:enter="transition ease-out duration-200"
+                    x-transition:enter-start="opacity-0 transform -translate-y-4"
+                    x-transition:enter-end="opacity-100 transform translate-y-0"
+                    x-transition:leave="transition ease-in duration-150"
+                    x-transition:leave-start="opacity-100 transform translate-y-0"
+                    x-transition:leave-end="opacity-0 transform -translate-y-4"
+                    class="px-6 py-4 bg-gray-50 text-secondary-700"
+                >
+                    Our delivery estimates are highly accurate, based on real-time data and historical delivery patterns. We update estimates automatically if any delays occur during transit.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="../unpkg.com/alpinejs%403.14.9/dist/cdn.min.js" defer></script>
+        </div>
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="bg-horizon-800 text-white mt-16">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <a href="/index.html" class="inline-block mb-6">
+                        <span class="font-display text-2xl font-bold text-white">
+                           Titen<span class="text-gold-500">Freight</span>
+                        </span>
+                    </a>
+                    <div class="space-y-2 text-gray-300">
+                        <p>
+                            <a href="mailto:support@titenfreight.com" class="hover:text-gold-400 transition-colors duration-200">
+
+                            </a>
+                        </p>
+                        <p>  Ajmeri Gate Extn. 110002, New Delhi, India</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gold-400 mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="logistics.html" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Logistics
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.html" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.html" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gold-400 mb-6">Services</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Air Freight
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Ocean Freight
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Road Transport
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Warehousing
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gold-400 mb-6">Subscribe Newsletter</h3>
+                    <form action="#" class="space-y-4">
+                        <input type="email" placeholder="Enter your email address..." class="w-full px-4 py-2 bg-horizon-700 border border-horizon-600 rounded-md text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500">
+                        <button type="submit" class="w-full px-4 py-2 bg-gold-500 hover:bg-gold-600 text-horizon-800 font-medium rounded-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-12 pt-8 border-t border-horizon-700 text-center">
+                <p class="text-gray-400">&copy;  2025 Titenfreight. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button
+        id="back-to-top"
+        class="fixed bottom-6 right-6 p-3 rounded-full bg-gold-500 text-horizon-700 shadow-lg transform transition-transform duration-300 hover:scale-110 focus:outline-none hidden"
+    >
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script>
+        $(document).ready(function() {
+            // Mobile menu toggle
+            $('#mobile-menu-button').click(function() {
+                $('#mobile-menu').slideToggle();
+            });
+
+            // Back to top button
+            $(window).scroll(function() {
+                if ($(this).scrollTop() > 300) {
+                    $('#back-to-top').fadeIn();
+                } else {
+                    $('#back-to-top').fadeOut();
+                }
+            });
+
+            $('#back-to-top').click(function() {
+                $('html, body').animate({scrollTop: 0}, 800);
+                return false;
+            });
+        });
+    </script>
+    
+    <script type="module" src="./js/worker.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.all.min.js"
+        integrity="sha256-1cQTGybAoN6zAsKD5JCu5ui/YwHtGj1LYrRpN5uIsyA=" crossorigin="anonymous"></script>
+</body>
+
+ 
+
+
+<!-- Mirrored from titenfreight.com/track by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 03 Nov 2025 11:22:52 GMT -->
+</html>

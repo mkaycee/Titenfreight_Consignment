@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+
+
+<!-- Mirrored from titenfreight.com/track by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 03 Nov 2025 11:22:52 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="R4yYIHtAcbaitQ7esZSsWuvCfANlysmRYujXFmVK">
+    <meta name="description"
+        content="Titenfreight - Professional logistics and shipping company providing worldwide freight solutions">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon"
+        sizes="144x144">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon"
+        sizes="114x114">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon"
+        sizes="72x72">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="apple-touch-icon">
+    <link href="storage/app/public/photos/HbWpvmpeIx97v3TFGhjU2l66CVa3nxYsbpU62b2B.png" rel="shortcut icon">
+
+    <title>Titenfreight - Professional Logistics &amp; Shipping Solutions</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net/">
+    <link
+        href="https://fonts.bunny.net/css?family=playfair-display:400,500,600,700|montserrat:300,400,500,600,700&amp;display=swap"
+        rel="stylesheet" />
+
+
+
+    <!-- sweetalert -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.min.css"
+        integrity="sha256-VqBagSPahwzjkw8/E0KAY23AmFZuYBxX6f6uVDgY1rg=" crossorigin="anonymous">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        horizon: {
+  50:  '#eef5fb',
+  100: '#d9e7f5',
+  200: '#b7d2ea',
+  300: '#86b4da',
+  400: '#4f8ec6',
+  500: '#00376c', // base color
+  600: '#002f5c',
+  700: '#00264a',
+  800: '#001e39',
+  900: '#00182e',
+  950: '#000e1b'
+},
+                        gold: {
+                            400: '#fcd34d',
+                            500: '#fcb529',
+                            600: '#f59e0b',
+                        },
+                        secondary: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#020617',
+                        },
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.3s ease-out',
+                        'scale': 'scale 0.3s ease-in-out',
+                        'bounce-slow': 'bounce 3s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideDown: {
+                            '0%': { transform: 'translateY(-10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        scale: {
+                            '0%': { transform: 'scale(0.95)', opacity: '0' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                    },
+                    boxShadow: {
+                        'soft': '0 2px 15px -3px rgba(0, 0, 0, 0.07), 0 10px 20px -2px rgba(0, 0, 0, 0.04)',
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <!-- <script src="http://unpkg.com/alpinejs" defer></script> -->
+
+    <style>
+        [x-cloak] {
+            display: none !important;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b;
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-screen flex flex-col bg-white text-secondary-900">
+    <!-- Top Bar -->
+    <div class="bg-horizon-800 text-white py-2 hidden md:block">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center text-sm">
+                <div class="flex items-center space-x-6">
+                    <a href="mailto:support@titenfreight.com"
+                        class="flex items-center hover:text-gold-400 transition-colors duration-200">
+                        <i class="fas fa-envelope mr-2"></i>
+                        support@titenfreight.com
+                    </a>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 transition-all duration-300 bg-horizon-700 shadow-lg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="/index.html" class="flex items-center">
+
+
+
+                        <span class="font-display text-2xl md:text-3xl font-bold text-white tracking-wide">
+                            Titen<span class="text-gold-500">freight</span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="/admin/parcels.html"
+                        class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        Parcels
+                    </a>
+                    <a href="/admin/delivery.html"
+                        class="text-white hover:text-gold-400 text-base font-medium tracking-wide transition-colors duration-200">
+                        Delivery
+                    </a>
+                </nav>
+
+                <!-- Get Quote Button (Desktop) -->
+                <div class="hidden md:block">
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white hover:text-gold-400 focus:outline-none">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-horizon-700 shadow-lg hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="/admin/parcels.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    Parcels
+                </a>
+                <a href="/admin/delivery.html"
+                    class="block px-3 py-2 rounded-md text-base font-medium text-white hover:bg-horizon-600 transition-colors duration-200">
+                    Delivery
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- main -->
+    <main class="w-[98%] mx-auto max-w-3xl bg-white p-4 !text-sm">
+        <div class="text-3xl font-bold my-10 text-center">Manage Delivery</div>
+        <form id="deliveryForm">
+            <div class="text-3xl font-bold my-10">Delivery Information</div>
+            <div class="mb-4">
+                <div class="">Upload Stamp Image (Optional)</div>
+                <input type="file" name="stampImage" id="form-stampImage"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Upload Signature Image (Optional)</div>
+                <input type="file" name="signatureImage" id="form-signatureImage"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Parcel ID</div>
+                <input type="text" name="parcelID" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Progress</div>
+                <input type="number" name="progress" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Delivery Option</div>
+                <select name="type" class="w-full outline-none border border-gray-300 rounded-md p-3">
+                    <option value="">--Select--</option>
+                    <option value="AIR">AIR</option>
+                    <option value="SEA">SEA</option>
+                    <option value="ROAD">ROAD</option>
+                    <option value="TRAIN">TRAIN</option>
+                </select>
+            </div>
+            <div class="mb-4">
+                <div class="">Payment Method</div>
+                <input name="paymentMode" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Clearance Cost ($)</div>
+                <input type="number" placeholder="100" name="clearanceCost"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Delivery Cost ($)</div>
+                <input type="number" placeholder="100" name="deliveryCost"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Demurrage Cost ($)</div>
+                <input type="number" placeholder="100" name="shippingCost"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Stamp Date</div>
+                <input type="date" name="stampDate" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Stamp Time</div>
+                <input type="time" name="stampTime" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Logistics Carrier</div>
+                <input type="text" name="carrier" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div>
+                <div class="border-t border-gray-300 mt-6"></div>
+                <div class="-mt-5 p-2 bg-white w-fit font-bold mx-auto">Customer's Information</div>
+            </div>
+            <div class="mb-4">
+                <div class="">Customer's Name</div>
+                <input type="text" name="customerName"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Customer's Email</div>
+                <input type="text" name="customerEmail"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Customer's Contact No.</div>
+                <input type="text" name="customerPhone"
+                    class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Customer's Address</div>
+                <input type="textarea" name="customerAddress"
+                    class="w-full resize-none outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div>
+                <div class="border-t border-gray-300 mt-6"></div>
+                <div class="-mt-5 p-2 bg-white w-fit font-bold mx-auto">Sender's Information</div>
+            </div>
+            <div class="mb-4">
+                <div class="">Name</div>
+                <input type="text" name="senderName" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Email</div>
+                <input type="text" name="senderEmail" class="w-full outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <div class="mb-4">
+                <div class="">Address</div>
+                <input type="textarea" name="senderAddress"
+                    class="w-full resize-none outline-none border border-gray-300 rounded-md p-3">
+            </div>
+            <button type="submit"
+                class="w-full px-8 py-4 bg-horizon-500 hover:bg-gold-600 text-white font-semibold rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500 flex items-center justify-center mt-6">
+                Next
+            </button>
+        </form>
+        <form class="hidden" id="timelineForm">
+            <div class="text-3xl font-bold my-10">Timeline Information</div>
+            <div class="border border-gray-300 p-3 rounded-xl">
+                <div class="mb-4">
+                    <div class="">Timeline Title</div>
+                    <input type="text" name="title" class="w-full outline-none border border-gray-300 rounded-md p-3">
+                </div>
+                <div class="mb-4">
+                    <div class="">Timeline Location</div>
+                    <input type="text" name="location"
+                        class="w-full outline-none border border-gray-300 rounded-md p-3">
+                </div>
+                <div class="mb-4">
+                    <div class="">Timeline Date</div>
+                    <input type="date" name="date" class="w-full outline-none border border-gray-300 rounded-md p-3">
+                </div>
+                <div class="mb-4">
+                    <div class="">Timeline Time</div>
+                    <input type="time" name="time" class="w-full outline-none border border-gray-300 rounded-md p-3">
+                </div>
+                <div class="mb-4">
+                    <div class="">Timeline Comment</div>
+                    <textarea name="comment" name="comment"
+                        class="w-full outline-none resize-none border border-gray-300 rounded-md p-3"></textarea>
+                </div>
+            </div>
+            <div class="size-fit ml-auto ">
+                <button type="submit">
+                    <div class="text-gold-500 font-bold cursor-pointer my-5">+ Add Another Timeline
+                    </div>
+                </button>
+            </div>
+
+            <div class="">
+                <div class="font-bold text-3xl mb-3">Timelines</div>
+                <div class="display-timelines"></div>
+            </div>
+            <div class="grid grid-cols-2 gap-5">
+                <button type="button" id="handleBackAction"
+                    class="w-full px-8 py-4 bg-gray-400 hover:bg-gold-600 text-white font-semibold rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500 flex items-center justify-center mt-6">
+                    Back
+                </button>
+                <button type="button" id="handleFormAction"
+                    class="w-full px-8 py-4 bg-horizon-500 hover:bg-gold-600 text-white font-semibold rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500 flex items-center justify-center mt-6">
+                    Save Details
+                </button>
+            </div>
+        </form>
+    </main>
+
+    <!-- loader -->
+    <div
+        class="hidden overallLoader fixed size-full z-50 bg-white/20 backdrop-blur-sm top-0 left-0 flex flex-col items-center justify-center">
+        <div class="lds-roller">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        Loading...
+    </div>
+    <style>
+        .lds-roller,
+        .lds-roller div,
+        .lds-roller div:after {
+            box-sizing: border-box;
+        }
+
+        .lds-roller {
+            display: inline-block;
+            position: relative;
+            width: 80px;
+            height: 80px;
+        }
+
+        .lds-roller div {
+            animation: lds-roller 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+            transform-origin: 40px 40px;
+        }
+
+        .lds-roller div:after {
+            content: " ";
+            display: block;
+            position: absolute;
+            width: 7.2px;
+            height: 7.2px;
+            border-radius: 50%;
+            background: currentColor;
+            margin: -3.6px 0 0 -3.6px;
+        }
+
+        .lds-roller div:nth-child(1) {
+            animation-delay: -0.036s;
+        }
+
+        .lds-roller div:nth-child(1):after {
+            top: 62.62742px;
+            left: 62.62742px;
+        }
+
+        .lds-roller div:nth-child(2) {
+            animation-delay: -0.072s;
+        }
+
+        .lds-roller div:nth-child(2):after {
+            top: 67.71281px;
+            left: 56px;
+        }
+
+        .lds-roller div:nth-child(3) {
+            animation-delay: -0.108s;
+        }
+
+        .lds-roller div:nth-child(3):after {
+            top: 70.90963px;
+            left: 48.28221px;
+        }
+
+        .lds-roller div:nth-child(4) {
+            animation-delay: -0.144s;
+        }
+
+        .lds-roller div:nth-child(4):after {
+            top: 72px;
+            left: 40px;
+        }
+
+        .lds-roller div:nth-child(5) {
+            animation-delay: -0.18s;
+        }
+
+        .lds-roller div:nth-child(5):after {
+            top: 70.90963px;
+            left: 31.71779px;
+        }
+
+        .lds-roller div:nth-child(6) {
+            animation-delay: -0.216s;
+        }
+
+        .lds-roller div:nth-child(6):after {
+            top: 67.71281px;
+            left: 24px;
+        }
+
+        .lds-roller div:nth-child(7) {
+            animation-delay: -0.252s;
+        }
+
+        .lds-roller div:nth-child(7):after {
+            top: 62.62742px;
+            left: 17.37258px;
+        }
+
+        .lds-roller div:nth-child(8) {
+            animation-delay: -0.288s;
+        }
+
+        .lds-roller div:nth-child(8):after {
+            top: 56px;
+            left: 12.28719px;
+        }
+
+        @keyframes lds-roller {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+    <!-- Footer -->
+    <footer class="bg-horizon-800 text-white mt-16">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <a href="/index.html" class="inline-block mb-6">
+                        <span class="font-display text-2xl font-bold text-white">
+                            Titen<span class="text-gold-500">Freight</span>
+                        </span>
+                    </a>
+                    <div class="space-y-2 text-gray-300">
+                        <p>
+                            <a href="mailto:support@titenfreight.com"
+                                class="hover:text-gold-400 transition-colors duration-200">
+
+                            </a>
+                        </p>
+                        <p> Ajmeri Gate Extn. 110002, New Delhi, India</p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gold-400 mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="logistics.html"
+                                class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Logistics
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.html"
+                                class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.html"
+                                class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html"
+                                class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gold-400 mb-6">Services</h3>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Air Freight
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Ocean Freight
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Road Transport
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="text-gray-300 hover:text-gold-400 transition-colors duration-200">
+                                Warehousing
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gold-400 mb-6">Subscribe Newsletter</h3>
+                    <form action="#" class="space-y-4">
+                        <input type="email" placeholder="Enter your email address..."
+                            class="w-full px-4 py-2 bg-horizon-700 border border-horizon-600 rounded-md text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-gold-500">
+                        <button type="submit"
+                            class="w-full px-4 py-2 bg-gold-500 hover:bg-gold-600 text-horizon-800 font-medium rounded-md transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gold-500">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-12 pt-8 border-t border-horizon-700 text-center">
+                <p class="text-gray-400">&copy; 2025 Titenfreight. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 p-3 rounded-full bg-gold-500 text-horizon-700 shadow-lg transform transition-transform duration-300 hover:scale-110 focus:outline-none hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script>
+        $(document).ready(function () {
+            // Mobile menu toggle
+            $('#mobile-menu-button').click(function () {
+                $('#mobile-menu').slideToggle();
+            });
+
+            // Back to top button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 300) {
+                    $('#back-to-top').fadeIn();
+                } else {
+                    $('#back-to-top').fadeOut();
+                }
+            });
+
+            $('#back-to-top').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+        });
+    </script>
+
+    <script type="module" src="../js/delivery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.26.3/dist/sweetalert2.all.min.js"
+        integrity="sha256-1cQTGybAoN6zAsKD5JCu5ui/YwHtGj1LYrRpN5uIsyA=" crossorigin="anonymous"></script>
+
+</body>
+
+
+</html>
